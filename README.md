@@ -66,7 +66,7 @@ Because the power board adds a USB-C plug and a LiPo battery (401228), I made a 
   <img src="documentation/TinyPocketRadioMod_caseback.jpg" width="32%">
 </p>
 
-# References, Links and Notes
+# References
 - [Original project: ATtiny13-TinyPocketRadio](https://github.com/wagiminator/ATtiny13-TinyPocketRadio)
 - [CR2032-Battery-Holder-Conversion (LiPo power board)](https://github.com/valeriantora/CR2032-Battery-Holder-Conversion)
 
