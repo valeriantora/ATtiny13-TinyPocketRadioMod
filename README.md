@@ -12,7 +12,7 @@ A modified version of Stefan Wagner's [ATtiny13-TinyPocketRadio](https://github.
 | Power source | CR2032 coin cell | LiPo battery (any capacity, 150mAh used here) |
 | Power board | None | [CR2032-Battery-Holder-Conversion](https://github.com/valeriantora/CR2032-Battery-Holder-Conversion) |
 | Regulation | None | Integrated with power board |
-| Charging | No | Integrated with power board |
+| Charging | None | Integrated with power board |
 | Firmware | - | Original code, different fuse setting |
 
 # Hardware and Software
