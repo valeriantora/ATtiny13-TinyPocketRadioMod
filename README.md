@@ -61,9 +61,9 @@ LiPo cells can catch fire if overcharged, punctured or shorted. Charge only with
 Because the power board adds a USB-C plug and a LiPo battery (401228), I made a simple 3D printed enclosure that holds the PCB and the battery together. The files are in the [3dprint](3dprint/) folder.
 
 <p align="center">
-  <img src="documentation/TinyPocketRadioMod_casefront.jpg" width="30%">
-  <img src="documentation/TinyPocketRadioMod_caseunder.jpg" width="30%">
-  <img src="documentation/TinyPocketRadioMod_caseback.jpg" width="30%">
+  <img src="documentation/TinyPocketRadioMod_casefront.jpg" width="20%">
+  <img src="documentation/TinyPocketRadioMod_caseunder.jpg" width="20%">
+  <img src="documentation/TinyPocketRadioMod_caseback.jpg" width="20%">
 </p>
 
 # References, Links and Notes
