@@ -78,4 +78,5 @@ Original design and firmware by **Stefan Wagner (wagiminator)**.
 
 This work is licensed under Creative Commons Attribution-ShareAlike 3.0 Unported License.
 (http://creativecommons.org/licenses/by-sa/3.0/)
+
 Based on ATtiny13-TinyPocketRadio by Stefan Wagner, also licensed under CC BY-SA 3.0.
