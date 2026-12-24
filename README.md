@@ -32,7 +32,7 @@ The battery can be of any capacity. A 150mAh cell was chosen here to keep the ra
 
 **Use only one power source at a time. Do not install a CR2032 while the LiPo power board is connected.** Never connect a bare LiPo directly to the radio board. Always go through the power board.
 
-## Fuses and Programming
+## Fuses and Uploading
 Upload the original code with this fuse setting. The only change is the high fuse, which enables the brown-out detector at 2.7V so the ATtiny resets cleanly when the LiPo is nearly empty.
 
 | Fuse | Value |
